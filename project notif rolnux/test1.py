@@ -1,7 +1,7 @@
 import requests
 
-token = "7998824610:AAEGJ5_NqpnJ46X0hZqiBcRJ2_vxA0U20WI"
-chat_id = "1999536233"
+token = ""
+chat_id = ""
 message = "terhubung"
 
 url = f"https://api.telegram.org/bot7998824610:AAEGJ5_NqpnJ46X0hZqiBcRJ2_vxA0U20WI/sendMessage"

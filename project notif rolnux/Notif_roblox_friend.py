@@ -1,9 +1,9 @@
 import requests
 import time
 
-user_id = 2683820437
-token = "7998824610:AAEGJ5_NqpnJ46X0hZqiBcRJ2_vxA0U20WI"
-chat_id = 1999536233  
+user_id = "isi is roblox anda"
+token = "isi token tele anda"
+chat_id = "isi chat id"  
 delay = 1 
 
 def get_roblox_status(user_id):
